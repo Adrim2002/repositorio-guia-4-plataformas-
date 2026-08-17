@@ -1,0 +1,7 @@
+considerando este contexto quiero realizar una pagian quiero que me des una plantilla correspondiente (siendoque la plataformainstitucional consta con esta arquitectura (aparado inicial parte superrior (articulos de opinion), (podcast), (multimedia(imagenes, videos))) considerando esto quiero que me des los htmls correspondientes,  js si es necesario y csss para asi darle personaldiad etc quiero una plantilla hecha y derecha
+asi mismo quieroque se vea de manera correctra en la parte general "pagian principal contenga " me muestre (imagen institucionaol  nombre de la institucion una breve descripcion
+proseguimos con quienes somo y un contexto mas extenso en o que va ahi
+panel izquierdo:mision
+panel derecho:vision
+nustros objetivos
+nuestra insitutcion)
